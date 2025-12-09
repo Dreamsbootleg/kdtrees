@@ -2,13 +2,13 @@
 
 # Author
 
-|                              |                            |
-|------------------------------|----------------------------|
-| Name                         | Dreamsbootleg              |
+|                              |                              |
+|------------------------------|------------------------------|
+| Name                         | Dreamsbootleg                |
 | Partner(s)                   | Redacted for Privacy reasons |
-| Operating system             | laptops                    |
-| Hours to complete assignment | 40+ hours                  |
-| Additional help              | COS 265 TA and Dr. Denning |
+| Operating system             | laptops                      |
+| Hours to complete assignment | 40+ hours                    |
+| Additional help              | COS 265 TA and Dr. Denning   |
 
 # Implementations
 
@@ -27,7 +27,7 @@ kd-Tree Node
 - Describe how you implemented `PSKDTree`
     - PSKDTree uses a binary search tree. The nodes contain a point, a value, a direction, and pointers to a left and
       right node. Traveling the tree involves recursing the tree to find and insert nodes into the tree. Seperate
-      recursing functions were created for put(), get(), and nearest().Just like with the BruteForce implementation, a
+      recursing functions were created for put(), get(), and nearest(). Just like with the BruteForce implementation, a
       stack is used to keep track of all points in the collection and the size of the collection.
 - Describe the `Node` data type you used to implement the 2d tree data structure.
     - The Node simply contains a point, value, Partition.Compare dir, along with a left and right pointers.
@@ -36,8 +36,7 @@ Nearest Neighbor
 ------------------
 
 - Describe your method for nearest neighbor search in a brute force and kd tree.
-    - BruteForce
-        - The BruteForce implementation of nearest takes all points and puts them in a Maximum Priority Queue.
+    - The BruteForce implementation of nearest takes all points and puts them in a Maximum Priority Queue.
     - The PSKDTree implementation of nearest works by recursing down the left and right nodes depending on which side
       the cursor is on. It checks to see if that point is closer than the minimum tracked so far. Once it recurses back
       up, it checks to see if it needs to check the opposite side. It does this by taking the absolute distance of the
@@ -55,10 +54,10 @@ Include the memory for all referenced objects (including `Node` and `Point` obje
 the type is unknown and the object is owned by the client).
 Also, include the memory for all referenced objects, including any references to the `Direction` enum.
 
-| instance of                |    bytes    |
-|----------------------------|:-----------:|
-| `Point`                    |    $~96$    |
-| `PSKDTree` with $N$ points | $\sim ~96N$ |
+| instance of                |    bytes     |
+|----------------------------|:------------:|
+| `Point`                    |    $~232$    |
+| `PSKDTree` with $N$ points | $\sim ~232N$ |
 
 ## Runtime
 
